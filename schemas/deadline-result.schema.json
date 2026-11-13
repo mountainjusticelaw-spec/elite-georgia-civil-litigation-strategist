@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/ga-civil/deadline-result.schema.json",
+  "title": "Georgia Civil Deadline Result",
+  "type": "object",
+  "required": ["case_id", "status", "actions", "audit_event_id", "source_trace"],
+  "properties": {
+    "case_id": {"type": "string", "pattern": "^DL-[0-9]{3}$"},
+    "status": {
+      "type": "string",
+      "enum": [
+        "VERIFIED DATE PROPOSAL",
+        "PROTECTIVE DATE PROPOSAL",
+        "ATTORNEY REVIEW REQUIRED",
+        "BLOCKED — DO NOT CALENDAR OR FILE"
+      ]
+    },
+    "actions": {"type": "array", "items": {"type": "string"}},
+    "warnings": {"type": "array", "items": {"type": "string"}},
+    "surfaced": {"type": "array", "items": {"type": "string"}},
+    "sources_required": {"type": "array", "items": {"type": "string"}},
+    "audit_event_id": {"type": "string", "minLength": 1},
+    "source_trace": {"type": "object", "minProperties": 1}
+  },
+  "additionalProperties": true
+}

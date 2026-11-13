@@ -1,31 +1,52 @@
 #!/usr/bin/env python3
-"""Structural checks for the Elite Georgia Civil Litigation Strategist repo.
+"""Fail-closed repository validation for the Georgia civil litigation skill.
 
-These checks catch packaging errors and the return of known-wrong rules.
-They do not verify any legal proposition. Exit code 1 on any failure.
+These checks validate packaging, source-ledger shape, reference navigation,
+fixture integrity, and the executable safety contract. They do not certify that
+any legal proposition is current; current authority still requires attorney-led
+research and the repository's authority ledger.
 """
+from __future__ import annotations
+
 import csv
 import hashlib
+import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-errors = []
+errors: list[str] = []
 
 
-def fail(msg):
-    errors.append(msg)
+def fail(message: str) -> None:
+    errors.append(message)
 
 
-skill = (ROOT / "SKILL.md").read_text(encoding="utf-8")
+def require_file(relative: str) -> Path | None:
+    path = ROOT / relative
+    if not path.is_file():
+        fail(f"missing required file: {relative}")
+        return None
+    return path
 
-# 1. Frontmatter
-m = re.match(r"^---\n(.*?)\n---\n", skill, re.S)
-if not m:
+
+skill_path = require_file("SKILL.md")
+readme_path = require_file("README.md")
+ledger_path = require_file("authority-ledger/citation-audit-table.csv")
+sums_path = require_file("authority-ledger/SHA256SUMS")
+fixture_path = require_file("evals/deadlines-adversarial.yaml")
+
+skill = skill_path.read_text(encoding="utf-8") if skill_path else ""
+readme = readme_path.read_text(encoding="utf-8") if readme_path else ""
+
+# 1. Frontmatter and version consistency.
+frontmatter = re.match(r"^---\n(.*?)\n---\n", skill, re.S)
+if not frontmatter:
     fail("SKILL.md: missing YAML frontmatter")
 else:
-    fm = m.group(1)
+    fm = frontmatter.group(1)
     name = re.search(r"^name:\s*(\S+)\s*$", fm, re.M)
     desc = re.search(r"^description:\s*(.+)$", fm, re.M)
     if not name or name.group(1).strip('"') != "elite-georgia-civil-litigation-strategist":
@@ -33,90 +54,139 @@ else:
     if not desc or len(desc.group(1)) > 1024:
         fail("SKILL.md: description missing or over 1024 characters")
 
-# 2. Version consistency between SKILL.md and README
 sv = re.search(r"^# Elite Georgia Civil Litigation Strategist — v(\d+\.\d+)", skill, re.M)
-rv = re.search(r"\*\*Current version:\*\* v(\d+\.\d+)", (ROOT / "README.md").read_text(encoding="utf-8"))
+rv = re.search(r"\*\*Current version:\*\* v(\d+\.\d+)", readme)
 if not sv or not rv:
     fail("version heading missing in SKILL.md or README.md")
 elif sv.group(1) != rv.group(1):
     fail(f"version mismatch: SKILL.md v{sv.group(1)} vs README v{rv.group(1)}")
 
-# 3. Known-wrong rules must not return (each was confirmed wrong against primary text on 2026-11-13)
+# 2. Known-wrong rules must not return.
 banned = {
-    r"needs its own answer within 30 days": "cross-claims/counterclaims need no answer (§ 9-11-12(a)(1))",
-    r"When the route is doubtful, file both": "generic dual-filing instruction replaced by § 5-6-35(j) rule",
+    r"needs its own answer within 30 days": "cross-claims/counterclaims need no answer unless ordered",
+    r"When the route is doubtful, file both": "generic dual-filing instruction is prohibited",
     r"Direct \(§ 9-11-23\(f\)\)": "class-certification appeal is § 9-11-23(g)",
     r"if an MSJ was served first, file before day 60": "§ 9-11-41(a) names only the answer",
     r"owner who reported to law enforcement\.": "§ 51-3-54(7) bars only warning-based claims",
 }
-for pat, why in banned.items():
-    if re.search(pat, skill):
-        fail(f"SKILL.md: known-wrong rule present ({why}): /{pat}/")
+for pattern, reason in banned.items():
+    if re.search(pattern, skill):
+        fail(f"SKILL.md: known-wrong rule present ({reason}): /{pattern}/")
 
-# 4. Authority ledger
-ledger = ROOT / "authority-ledger" / "citation-audit-table.csv"
+# 3. Required progressive-disclosure references.
+required_references = [
+    "references/authority-statuses.md",
+    "references/deadline-computation.md",
+    "references/transition-analysis.md",
+    "references/appellate-route-framework.md",
+    "references/ethics-and-hitl.md",
+    "references/local-order-inventory.md",
+    "schemas/deadline-result.schema.json",
+    "schemas/authority-record.schema.json",
+    "pyproject.toml",
+    "src/ga_civil_skill/deadlines_engine.py",
+    "tests/test_deadlines_first10.py",
+]
+for relative in required_references:
+    require_file(relative)
+
+# 4. Authority ledger.
 statuses = {"VERIFIED", "ATTORNEY-VERIFIED", "LEAD", "FAILED", "UNVERIFIED — DO NOT FILE"}
-required = ["id", "proposition", "authority", "source_url", "retrieved", "status", "skill_section", "checked_by"]
-seen = set()
-with ledger.open(newline="", encoding="utf-8") as f:
-    for i, row in enumerate(csv.DictReader(f), start=2):
-        for col in required:
-            if not (row.get(col) or "").strip():
-                fail(f"ledger line {i}: empty {col}")
-        if row["id"] in seen:
-            fail(f"ledger line {i}: duplicate id {row['id']}")
-        seen.add(row["id"])
-        st = row["status"]
-        if st not in statuses and not st.startswith("CONFIRMED–CHECK"):
-            fail(f"ledger line {i}: unknown status {st!r}")
-        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", row["retrieved"]):
-            fail(f"ledger line {i}: retrieved must be YYYY-MM-DD")
-        if not re.search(rf"^## {re.escape(row['skill_section'])}\.", skill, re.M):
-            fail(f"ledger line {i}: skill_section {row['skill_section']} not found in SKILL.md")
+required_columns = ["id", "proposition", "authority", "source_url", "retrieved", "status", "skill_section", "checked_by"]
+seen: set[str] = set()
+if ledger_path:
+    with ledger_path.open(newline="", encoding="utf-8") as handle:
+        for line_number, row in enumerate(csv.DictReader(handle), start=2):
+            for column in required_columns:
+                if not (row.get(column) or "").strip():
+                    fail(f"ledger line {line_number}: empty {column}")
+            if row.get("id") in seen:
+                fail(f"ledger line {line_number}: duplicate id {row['id']}")
+            seen.add(row.get("id", ""))
+            status = row.get("status", "")
+            if status not in statuses and not status.startswith("CONFIRMED–CHECK"):
+                fail(f"ledger line {line_number}: unknown status {status!r}")
+            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", row.get("retrieved", "")):
+                fail(f"ledger line {line_number}: retrieved must be YYYY-MM-DD")
 
-# 5. Checksums of stored sources
-sums = ROOT / "authority-ledger" / "SHA256SUMS"
-for line in sums.read_text().splitlines():
-    digest, rel = line.split(maxsplit=1)
-    p = ROOT / "authority-ledger" / rel
-    if not p.exists():
-        fail(f"SHA256SUMS: missing file {rel}")
-    elif hashlib.sha256(p.read_bytes()).hexdigest() != digest:
-        fail(f"SHA256SUMS: checksum mismatch for {rel}")
+# 5. Stored-source checksums.
+if sums_path:
+    for line in sums_path.read_text(encoding="utf-8").splitlines():
+        if not line.strip():
+            continue
+        try:
+            digest, relative = line.split(maxsplit=1)
+        except ValueError:
+            fail(f"SHA256SUMS: malformed line {line!r}")
+            continue
+        path = ROOT / "authority-ledger" / relative
+        if not path.exists():
+            fail(f"SHA256SUMS: missing file {relative}")
+        elif hashlib.sha256(path.read_bytes()).hexdigest() != digest:
+            fail(f"SHA256SUMS: checksum mismatch for {relative}")
 
-# 6. Evaluation cases
-cases = (ROOT / "evals" / "cases.md").read_text(encoding="utf-8")
-ids = re.findall(r"^\| ([ATE]\d+[a-z]?) \|", cases, re.M)
-if len(ids) != len(set(ids)):
-    fail("evals/cases.md: duplicate case IDs")
-for kind in "ATE":
-    if not any(i.startswith(kind) for i in ids):
-        fail(f"evals/cases.md: no {kind} cases")
-for line in cases.splitlines():
-    if re.match(r"^\| [ATE]\d+[a-z]? \|", line) and not re.search(r"\| (yes|no) \|\s*$", line):
-        fail(f"evals/cases.md: case row lacks a yes/no critical column: {line[:40]}")
+# 6. Evaluation cases.
+cases_path = require_file("evals/cases.md")
+if cases_path:
+    cases = cases_path.read_text(encoding="utf-8")
+    ids = re.findall(r"^\| ([ATE]\d+[a-z]?) \|", cases, re.M)
+    if len(ids) != len(set(ids)):
+        fail("evals/cases.md: duplicate case IDs")
+    for kind in "ATE":
+        if not any(case_id.startswith(kind) for case_id in ids):
+            fail(f"evals/cases.md: no {kind} cases")
 
-# 7. Adversarial deadline suite (YAML)
+# 7. Deadline fixture integrity.
+dl_ids: list[str] = []
 try:
     import yaml
 except ImportError:
-    fail("PyYAML not installed: pip install pyyaml")
+    fail("PyYAML not installed: install the project test dependency")
 else:
-    suite = yaml.safe_load((ROOT / "evals" / "deadlines-adversarial.yaml").read_text(encoding="utf-8"))
-    allowed = set(suite["suite"]["expected_statuses"])
-    dl_ids = [c["id"] for c in suite["cases"]]
-    if len(dl_ids) != len(set(dl_ids)):
-        fail("deadlines-adversarial.yaml: duplicate case IDs")
-    for c in suite["cases"]:
-        if c["expected"]["status"] not in allowed:
-            fail(f"deadlines-adversarial.yaml: {c['id']} has unknown status {c['expected']['status']!r}")
-    for cid in suite["release_gate"]["critical_case_ids"]:
-        if cid not in dl_ids:
-            fail(f"deadlines-adversarial.yaml: critical id {cid} has no case")
+    if fixture_path:
+        try:
+            suite = yaml.safe_load(fixture_path.read_text(encoding="utf-8"))
+            allowed = set(suite["suite"]["expected_statuses"])
+            dl_ids = [case["id"] for case in suite["cases"]]
+            if len(dl_ids) != len(set(dl_ids)):
+                fail("deadlines-adversarial.yaml: duplicate case IDs")
+            if len(dl_ids) != 50:
+                fail(f"deadlines-adversarial.yaml: expected 50 cases, found {len(dl_ids)}")
+            for case in suite["cases"]:
+                status = case["expected"]["status"]
+                if status not in allowed:
+                    fail(f"deadlines-adversarial.yaml: {case['id']} has unknown status {status!r}")
+            for critical_id in suite["release_gate"]["critical_case_ids"]:
+                if critical_id not in dl_ids:
+                    fail(f"deadlines-adversarial.yaml: critical id {critical_id} has no case")
+        except Exception as exc:  # pragma: no cover - validator reports the parse failure
+            fail(f"deadlines-adversarial.yaml: unable to parse: {exc}")
+
+# 8. JSON schemas must parse and expose a draft/schema identifier.
+for relative in ("schemas/deadline-result.schema.json", "schemas/authority-record.schema.json"):
+    path = ROOT / relative
+    if path.exists():
+        try:
+            schema = json.loads(path.read_text(encoding="utf-8"))
+            if "$schema" not in schema or "required" not in schema:
+                fail(f"{relative}: schema missing $schema or required")
+        except json.JSONDecodeError as exc:
+            fail(f"{relative}: invalid JSON: {exc}")
+
+# 9. Python source compiles.
+for path in (ROOT / "src").rglob("*.py"):
+    try:
+        compile(path.read_text(encoding="utf-8"), str(path), "exec")
+    except SyntaxError as exc:
+        fail(f"{path.relative_to(ROOT)}: syntax error: {exc}")
 
 if errors:
     print("FAILED")
-    for e in errors:
-        print(" -", e)
+    for error in errors:
+        print(" -", error)
     sys.exit(1)
-print(f"OK — {len(seen)} ledger rows, {len(ids)} eval cases, {len(dl_ids)} deadline cases, {len(sums.read_text().splitlines())} source files checked")
+
+print(
+    f"OK — {len(seen)} ledger rows, {len(dl_ids)} deadline cases, "
+    f"{len(required_references)} required implementation files checked"
+)

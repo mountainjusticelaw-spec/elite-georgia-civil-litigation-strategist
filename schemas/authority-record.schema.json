@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/ga-civil/authority-record.schema.json",
+  "title": "Georgia Civil Authority Record",
+  "type": "object",
+  "required": ["id", "proposition", "authority", "source_url", "retrieved", "status", "skill_section", "checked_by"],
+  "properties": {
+    "id": {"type": "string", "minLength": 1},
+    "proposition": {"type": "string", "minLength": 1},
+    "authority": {"type": "string", "minLength": 1},
+    "pinpoint": {"type": "string"},
+    "source_class": {"type": "string", "minLength": 1},
+    "source_url": {"type": "string", "minLength": 1},
+    "retrieved": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "status": {"type": "string", "minLength": 1},
+    "notes": {"type": "string"},
+    "skill_section": {"type": "string", "minLength": 1},
+    "checked_by": {"type": "string", "minLength": 1}
+  },
+  "additionalProperties": true
+}
