@@ -1,0 +1,150 @@
+Retrieved 2026-11-13 from https://georgiacommons.org/code/9-11-35
+Unofficial text extracted from the page HTML; not the official Code. Navigation text may remain.
+
+O.C.G.A. § 9-11-35. Physical and mental examination of persons. | Georgia Commons 
+
+ Skip to content 
+ Georgia Commons About Products 
+
+Collections 
+
+ Search Every collection in one search 
+
+ Bills General Assembly legislation 
+
+ Meetings What was said in the House and Senate 
+
+ Opinions Georgia Supreme Court decisions 
+
+ Georgia Code State law and the constitutions 
+
+Tools 
+
+ Ask the Commons Answers that quote the documents 
+
+ API Pull any document into your code 
+
+ MCP server Connect your AI assistant 
+
+Our other work 
+
+ Georgia Civic Data Public data on schools, communities, and immigration 
+
+ Georgia Homeroom School standards, grade by grade 
+
+ Español 
+
+ Menu 
+ About 
+
+Collections 
+
+ Search Every collection in one search 
+
+ Bills General Assembly legislation 
+
+ Meetings What was said in the House and Senate 
+
+ Opinions Georgia Supreme Court decisions 
+
+ Georgia Code State law and the constitutions 
+
+Tools 
+
+ Ask the Commons Answers that quote the documents 
+
+ API Pull any document into your code 
+
+ MCP server Connect your AI assistant 
+
+Our other work 
+
+ Georgia Civic Data Public data on schools, communities, and immigration 
+
+ Georgia Homeroom School standards, grade by grade 
+
+ Español (opens in a new tab) 
+ Georgia Code 
+ / Title 9 
+ / Chapter 11 
+ / 9-11-35 
+Official Code of Georgia Annotated 
+Title 9. CIVIL PRACTICE · Chapter 11. CIVIL PRACTICE ACT · Article 5. DEPOSITIONS AND DISCOVERY 
+9-11-35 . Physical and mental examination of persons. 
+ Active 
+Current through: Including Acts of the 2025 Regular Session of the General Assembly. Copy for LLM View as markdown View raw Send to AI 
+ Open in Claude 
+ Open in Claude app 
+ Open in ChatGPT 
+
+ (a) 
+
+Order for examination. When the mental or physical condition (including the blood group) of a party, or of a person in the custody or under the legal control of a party, is in controversy, the court in which the action is pending may order the party to submit to a physical examination by a physician or to submit to a mental examination by a physician or a licensed psychologist or to produce for examination the person in his custody or legal control. The order may be made only on motion for good cause shown and upon notice to the person to be examined and to all parties and shall specify the time, place, manner, conditions, and scope of the examination and the person or persons by whom it is to be made. # 
+
+ (b) 
+
+Report of examining physician or psychologist. # 
+
+ (1) 
+
+If requested by the party against whom an order is made under subsection (a) of this Code section or by the person examined, the party causing the examination to be made shall deliver to him a copy of a detailed written report of the examining physician or psychologist setting out his findings, including results of all tests made, diagnoses, and conclusions, together with like reports of all earlier examinations of the same condition. # 
+
+ (2) 
+
+Any party shall be entitled, upon request, to receive from the party whose physical or mental condition is in issue, or who is in control of, or has legal custody of, a person whose physical or mental condition is in issue, a report of any and every examination, previously or thereafter made, of the condition in issue, unless, in the case of a report of examination of a person not a party, the party shows that he is unable to obtain it. # 
+
+ (3) 
+
+The court, on motion, may make an order against a party requiring delivery of a report under paragraph (1) or (2) of this subsection on such terms as are just; and, if a physician or psychologist fails or refuses to make a report, the court may exclude his testimony if offered at the trial. # 
+
+ (4) 
+
+By requesting and obtaining a report of the examination so ordered or by taking the deposition of the examiner, the party examined waives any privilege he may have in that action, or any other action involving the same controversy, regarding the testimony of every other person who has examined or may thereafter examine him in respect to the same mental or physical condition. # 
+
+ (5) 
+
+Paragraphs (1) through (4) of this subsection apply to examinations made by agreement of the parties, unless the agreement expressly provides otherwise. Paragraphs (1) through (4) of this subsection do not preclude discovery of a report of an examining physician or psychologist or the taking of a deposition of the physician or psychologist in accordance with any other Code section of this chapter. # 
+
+The notes below are printed with the section but are not enacted law (O.C.G.A. § 1-1-1(c)). They are shown apart from the text. 
+History 
+
+Ga. L. 1966, p. 609, § 35; Ga. L. 1972, p. 510, § 8; Ga. L. 2001, p. 808, § 1. 
+Cross references 
+
+Disclosure of medical records, § 24-12-10 et seq. Appointment of physicians and surgeons for examination of employees filing claim for workers’ compensation, § 34-9-101. Examination of employee upon request by employer, and as to effect of refusal of examination, § 34-9-202. 
+Law reviews 
+
+For article, ‘‘Ex Parte Communications with an Opponent’s Employees and Expert Witnesses: Which Potential Witnesses Can a Lawyer Talk to Without Breaking the Rules?,’’ see 27 Ga. St. B.J. 6 (1990).
+
+For note, ‘‘Default Judgments Under the Federal Rules of Civil Procedure and the Georgia Civil Practice Act,’’ see 7 Ga. St. B.J. 385 (1971).
+
+For comment on Rider v. Rider, 110 Ga. App. 382, 138 S.E.2d 621 (1964), see 16 Mercer L. Rev. 461 (1965). 
+Other notes 
+
+ U.S. Code. For provisions of Federal Rules of Civil Procedure, Rule 35, see 28 U.S.C. 
+
+ Read the official page (the state's PDF, opened at the page this text was read from). 
+Current through: Including Acts of the 2025 Regular Session of the General Assembly. 
+Text read from t9-ch11-(v7)-2015-pdf.pdf, Volume V7, 2015 edition, pages 489 to 491; merge action: annotated; file SHA-256 3e6a3f858b06. 
+ Your question about O.C.G.A. § 9-11-35. Physical and mental examination of persons. 
+ Ask 
+
+ What does this section say? 
+ Explain each part of this section in plain words. 
+
+The assistant can say what this section says in this edition, quoting it and linking to it. It will not apply the law to your situation, and nothing here is legal advice. 
+ Plain text of this section Previous: 9-11-34.1 Next: 9-11-36 
+ Machine-readable https://georgiacommons.org/code/9-11-35.md · https://georgiacommons.org/code/index.md · MCP https://mcp.georgiacommons.org/mcp 
+Georgia Commons is not affiliated with the State of Georgia. The official text is the state's own publication, linked above. Nothing on this page is legal advice. 
+
+ Georgia Commons 
+Making Georgia's public government documents usable for everyone. Free, non-partisan, and built in the public interest. 
+
+Collections Search Bills Meetings Opinions Georgia Code 
+Tools Ask the Commons API MCP server For assistants 
+Our other work Georgia Civic Data Georgia Homeroom 
+Organization About Help and contact Privacy Terms shane@georgiacivicdata.org 
+
+Georgia Commons is an independent project of Georgia Civic Data. It is not affiliated with, operated by, or endorsed by the State of Georgia, its courts, or any government agency. Summaries are for general information and are not legal advice. 
+Bill data from the Georgia General Assembly's website . Opinion data via CourtListener , a project of the Free Law Project, and the Supreme Court of Georgia's website . The Code is read from the volumes the State of Georgia publishes. Bill and opinion summaries are powered by Anthropic Claude. Meeting videos are the House's and the Senate's, on their Vimeo channels; meeting transcripts are made with ElevenLabs and meeting summaries with OpenAI. 
+Created by Georgia Civic Data .

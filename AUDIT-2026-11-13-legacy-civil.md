@@ -156,3 +156,21 @@ These describe what was checked during this audit. They are not verification for
 The skill's self-correction rule (A3 rule 9) and the hard stop already point the same way.
 
 **Limits:** georgiacommons.org is unofficial code text, so those items are tagged [V-S], not [V-P]. The enrolled acts were read as "AS PASSED" PDFs. No evaluation runs have been recorded yet.
+
+---
+
+# Part 3 — Manus repository architecture and core SKILL.md template
+
+**Adopted now:**
+- **Authority ledger.** `authority-ledger/` has 19 proposition-level rows (P01–P19). Each row records the source read on Nov. 13, 2026 and its status. Stored copies of the sources are checksummed.
+- **Baseline record.** `audit/baseline/` records the hash of the unchanged v2.7 file.
+- **Validator and CI.** `scripts/validate.py` runs in CI on every pull request. It checks the frontmatter and version consistency, keeps known-wrong rules from returning, validates the ledger fields and checksums, and checks the format of the eval cases. A negative test (putting the cross-claim error back) fails as expected.
+
+**Not adopted, and why:**
+- **Core SKILL.md template.** It has no Georgia law in it. It points to 30+ files that don't exist (`references/*`, `law-modules/*`, `proposition-register.yaml`). It also requires "authenticated attorney identity" before any output. In a chat, Claude has no way to authenticate anyone, so that gate would either block all work or be ignored. Replacing the current skill with it would remove the substantive law and add no working control.
+- **YAML law modules, identity/action-gate controls, redaction scripts, immutable audit logs.** Nothing in a Claude skill executes or enforces these files. They would be documents that look like controls without acting as controls. If George wants enforced gates, they belong in WeaverLawOS, which can execute them.
+- **Generated re-audit scores.** A score is only meaningful when evaluation runs are recorded by an independent judge. None have been run.
+
+**Open decision (owner):** whether to move Part B out of SKILL.md into per-topic reference files.
+- **For:** the full ~95 KB file loads in every session today, so a split would cut the context used.
+- **Against:** the skill would become multi-file, installed as a folder or zip rather than a single SKILL.md.

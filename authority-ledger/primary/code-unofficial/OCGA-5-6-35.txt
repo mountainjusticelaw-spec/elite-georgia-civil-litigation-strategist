@@ -1,0 +1,264 @@
+Retrieved 2026-11-13 from https://georgiacommons.org/code/5-6-35
+Unofficial text extracted from the page HTML; not the official Code. Navigation text may remain.
+
+O.C.G.A. § 5-6-35. Cases requiring application for appeal; requirements for application; procedure; timing; effect. | Georgia Commons 
+
+ Skip to content 
+ Georgia Commons About Products 
+
+Collections 
+
+ Search Every collection in one search 
+
+ Bills General Assembly legislation 
+
+ Meetings What was said in the House and Senate 
+
+ Opinions Georgia Supreme Court decisions 
+
+ Georgia Code State law and the constitutions 
+
+Tools 
+
+ Ask the Commons Answers that quote the documents 
+
+ API Pull any document into your code 
+
+ MCP server Connect your AI assistant 
+
+Our other work 
+
+ Georgia Civic Data Public data on schools, communities, and immigration 
+
+ Georgia Homeroom School standards, grade by grade 
+
+ Español 
+
+ Menu 
+ About 
+
+Collections 
+
+ Search Every collection in one search 
+
+ Bills General Assembly legislation 
+
+ Meetings What was said in the House and Senate 
+
+ Opinions Georgia Supreme Court decisions 
+
+ Georgia Code State law and the constitutions 
+
+Tools 
+
+ Ask the Commons Answers that quote the documents 
+
+ API Pull any document into your code 
+
+ MCP server Connect your AI assistant 
+
+Our other work 
+
+ Georgia Civic Data Public data on schools, communities, and immigration 
+
+ Georgia Homeroom School standards, grade by grade 
+
+ Español (opens in a new tab) 
+ Georgia Code 
+ / Title 5 
+ / Chapter 6 
+ / 5-6-35 
+Official Code of Georgia Annotated 
+Title 5. APPEAL AND ERROR · Chapter 6. CERTIORARI AND APPEALS TO APPELLATE COURTS GENERALLY · Article 2. APPELLATE PRACTICE 
+5-6-35 . Cases requiring application for appeal; requirements for application; procedure; timing; effect. 
+ Active 
+Current through: Including Acts of the 2025 Regular Session of the General Assembly. Copy for LLM View as markdown View raw Send to AI 
+ Open in Claude 
+ Open in Claude app 
+ Open in ChatGPT 
+
+ (a) 
+
+Appeals in the following cases shall be taken as provided in this Code section: # 
+
+ (1) 
+
+Appeals from decisions of the superior courts reviewing decisions of the State Board of Workers’ Compensation, the State Board of Education, auditors, state and local administrative agencies, lower courts, and quasi-judicial decisions of boards or agencies of local governments, including those defined in paragraphs (1.1) and (1.2) of Code Section 36-66-3 by petition for review; provided, however, that this provision shall not apply to decisions of the Public Service Commission and probate courts and to cases involving ad valorem taxes and condemnations; # 
+
+ (2) 
+
+Appeals from judgments or orders in divorce, alimony, and other domestic relations cases including, but not limited to, granting or refusing a divorce or temporary or permanent alimony or holding or declining to hold persons in contempt of such alimony judgment or orders; # 
+
+ (3) 
+
+Appeals from cases involving distress or dispossessory warrants in which the only issue to be resolved is the amount of rent due and such amount is $2,500.00 or less; # 
+
+ (4) 
+
+Appeals from cases involving garnishment or attachment, except as provided in paragraph (5) of subsection (a) of Code Section 5-6-34; # 
+
+ (5) 
+
+Appeals from orders revoking probation; # 
+
+ (5.1) 
+
+Appeals from decisions of superior courts reviewing decisions of the Sexual Offender Risk Review Board; # 
+
+ (5.2) 
+
+Appeals from decisions of superior courts granting or denying petitions for release pursuant to Code Section 42-1-19; # 
+
+ (5.3) 
+
+Direct appeals from guilty pleas; # 
+
+ (6) 
+
+Appeals in all actions for damages in which the judgment is $10,000.00 or less; # 
+
+ (7) 
+
+Appeals, when separate from an original appeal, from the denial of an extraordinary motion for new trial; # 
+
+ (8) 
+
+Appeals from orders under subsection (d) of Code Section 9-11-60 denying a motion to set aside a judgment or under subsection (e) of Code Section 9-11-60 denying relief upon a complaint in equity to set aside a judgment; # 
+
+ (9) 
+
+Appeals from orders granting or denying temporary restraining orders; # 
+
+ (10) 
+
+Appeals from awards of attorney’s fees or expenses of litigation under Code Section 9-15-14; # 
+
+ (11) 
+
+Appeals from decisions of the state courts reviewing decisions of the magistrate courts by de novo proceedings so long as the subject matter is not otherwise subject to a right of direct appeal; # 
+
+ (12) 
+
+Appeals from orders terminating parental rights; and # 
+
+ (13) 
+
+Appeals from orders under subsection (a) of Code Section 44-14-610 granting or denying an objection to the filing of a lis pendens or granting or denying a motion canceling a lis pendens. # 
+
+ (b) 
+
+All appeals taken in cases specified in subsection (a) of this Code section shall be by application in the nature of a petition enumerating the errors to be urged on appeal and stating why the appellate court has jurisdiction. The application shall specify the order or judgment being appealed and, if the order or judgment is interlocutory, the application shall set forth, in addition to the enumeration of errors to be urged, the need for interlocutory appellate review. # 
+
+ (c) 
+
+The applicant shall include as exhibits to the petition a copy of the order or judgment being appealed and should include a copy of the petition or motion which led directly to the order or judgment being appealed and a copy of any responses to the petition or motion. An applicant may include copies of such other parts of the record or transcript as he deems appropriate. No certification of such copies by the clerk of the trial court shall be necessary in conjunction with the application. # 
+
+ (d) 
+
+The application shall be filed with the clerk of the Supreme Court or the Court of Appeals within 30 days of the entry of the order, decision, or judgment complained of and a copy of the application, together with a list of those parts of the record included with the application, shall be served upon the opposing party or parties as provided by law, except that the service shall be perfected at or before the filing of the application. When a motion for new trial, a motion in arrest of judgment, or a motion for judgment notwithstanding the verdict has been filed, the application shall be filed within 30 days after the entry of the order granting, overruling, or otherwise finally disposing of the motion. # 
+
+ (e) 
+
+The opposing party or parties shall have ten days from the date on which the application is filed in which to file a response. The response may be accompanied by copies of the record in the same manner as is allowed with the application. The response may point out that the decision of the trial court was not error, or that the enumeration of error cannot be considered on appeal for lack of a transcript of evidence or for other reasons. # 
+
+ (f) 
+
+The Supreme Court or the Court of Appeals shall issue an order granting or denying such an appeal within 30 days of the date on which the application was filed. # 
+
+ (g) 
+
+Within ten days after an order is issued granting the appeal, the applicant, to secure a review of the issues, shall file a notice of appeal as provided by law. The procedure thereafter shall be the same as in other appeals. # 
+
+ (h) 
+
+The filing of an application for appeal shall act as a supersedeas to the extent that a notice of appeal acts as supersedeas. # 
+
+ (i) 
+
+This Code section shall not affect Code Section 9-14-52, relating to practice as to appeals in certain habeas corpus cases. # 
+
+ (j) 
+
+When an appeal in a case enumerated in subsection (a) of Code Section 5-6-34, but not in subsection (a) of this Code section, is initiated by filing an otherwise timely application for permission to appeal pursuant to subsection (b) of this Code section without also filing a timely notice of appeal, the appellate court shall have jurisdiction to decide the case and shall grant the application. Thereafter the appeal shall proceed as provided in subsection (g) of this Code section. # 
+
+ (k) 
+
+Where an appeal is taken pursuant to this Code section for a judgment or order granting nonmonetary relief in a child custody case, such judgment or order shall stand until reversed or modified by the reviewing court unless the trial court states otherwise in its judgment or order. # 
+
+The notes below are printed with the section but are not enacted law (O.C.G.A. § 1-1-1(c)). They are shown apart from the text. 
+History 
+
+Ga. L. 1979, p. 619, §§ 3, 6; Ga. L. 1982, p. 3, § 5; Ga. L. 1984, p. 22, § 5; Ga. L. 1984, p. 599, § 2; Ga. L. 1986, p. 1591, § 2; Ga. L. 1988, p. 1357, § 1; Ga. L. 1991, p. 412, § 1; Ga. L. 1994, p. 347, § 2; Ga. L. 1997, p. 543, § 1; Ga. L. 2007, p. 554, § 3/HB 369; Ga. L. 2010, p. 168, § 1/HB 571; Ga. L. 2011, p. 562, § 2/SB 139; Ga. L. 2023, p. 605, § 2-1/HB 444, effective July 1, 2023; Ga. L. 2023, p. 637, § 2-1/HB 188, effective May 4, 2023; Ga. L. 2023, p. 728, § 2/HB 186, effective July 1, 2023; Ga. L. 2025, p. 476, § 2-2/HB 155, effective July 1, 2025; Ga. L. 2025, p. 621, § 1-2/HB 176, effective May 14, 2025. 
+Amendments 
+
+The first 2023 amendment, effective July 1, 2023, deleted “and” at the end of paragraph (a)(11), substituted “; and” for a period at the end of paragraph (a)(12), and added paragraph (a)(13). See Editor’s notes for applicability.
+
+The second 2023 amendment, effective May 4, 2023, substituted “Sexual Offender Risk Review Board” for “Sexual Offender Registration Review Board” in paragraph (a)(5.1). See Editor’s notes for applicability.
+
+The third 2023 amendment, effective July 1, 2023, substituted “petition for review” for “certiorari or de novo proceedings” in paragraph (a)(1). See Editor’s notes for applicability.
+
+The first 2025 amendment, effective July 1, 2025, substituted “agencies, lower courts, and quasi-judicial decisions of boards or agencies of local governments, including those defined in paragraphs (1.1) and (1.2) of Code Section 36-66-3 by petition” for “agencies, and lower court by petition” in paragraph (a)(1). See Editor’s notes for applicability.
+
+The second 2025 amendment, effective May 14, 2025, added paragraph (a)(5.3). 
+Editor's notes 
+
+Ga. L. 2023, p. 605, § 3-1/HB 444, not codified by the General Assembly, provides: “This Act shall apply to any lis pendens filed in the office of the clerk of the superior court on or after July 1, 2023.”
+
+Ga. L. 2023, p. 637, § 1-1/HB 188, not codified by the General Assembly, provides: “This Act shall be known and may be cited as ‘Mariam’s Law.’”
+
+Ga. L. 2023, p. 637, § 7-1/HB 188, not codified by the General Assembly, provides, in part, that “the punishment provisions of this Act shall apply to all offenses committed on and after July 1, 2023.”
+
+Ga. L. 2023, p. 728, § 5/HB 186, not codified by the General Assembly, provides, in part, that the amendment to paragraph (a)(1) applies to petitions for review filed in superior or state court on or after July 1, 2023.
+
+Ga. L. 2025, p. 476, § 3-1(b)/HB 476, not codified by the General Assembly, provides: “Part II of this Act shall become effective on July 1, 2025, and shall apply to all zoning and quasi-judicial decisions occurring on and after such date; provided, however, that no zoning or quasi-judicial decision occurring prior to December 31, 2026, shall be rendered invalid or void if a local government fails to implement the provisions set out in Code Section 36-66-5.1.” 
+Law reviews 
+
+For article, “Division of Labor: The Modernization of the Supreme Court of Georgia and Concomitant Workload Reduction Measures in the Court of Appeals,” see 30 Ga. St. U.L. Rev. 925 (2014).
+
+For article, “Annual Survey of Georgia Law: June 1, 2015 — May 31, 2016: Special Contribution: Open Chambers Revis-ited: Demystifying the Inner Workings and Culture of the Georgia Court of Appeals,” see 68 Mercer L. Rev. 1 (2016).
+
+For annual survey on administrative law, 68 Mercer L. Rev. 59 (2016).
+
+For annual survey on administrative law, see 69 Mercer L. Rev. 15 (2017).
+
+For annual survey on local government law, see 70 Mercer L. Rev. 177 (2018).
+
+For annual survey on zoning and land use law, see 70 Mercer L. Rev. 301 (2018).
+
+For annual survey on domestic relations, see 71 Mercer L. Rev. 83 (2019).
+
+For annual survey on local government law, see 71 Mercer L. Rev. 189 (2019).
+
+For annual survey on zoning and land use law, see 71 Mercer L. Rev. 363 (2019).
+
+For annual survey on local government, see 73 Mercer L. Rev. 193 (2021).
+
+For article with annual survey on administrative law, see 73 Mercer L. Rev. 1 (2021).
+
+For annual survey on administrative law, see 74 Mercer L. Rev. 17 (2022). 
+
+ Read the official page (the state's PDF, opened at the page this text was read from). 
+Current through: Including Acts of the 2025 Regular Session of the General Assembly. 
+Text read from t4-6-(v4)-pdf.pdf, Volume V4, 2013 edition, 2025 supplement, pages 136 to 140; merge action: replaced; file SHA-256 9d1b53199f62. 
+ Your question about O.C.G.A. § 5-6-35. Cases requiring application for appeal; requirements for application; procedure; timing; effect. 
+ Ask 
+
+ What does this section say? 
+ Explain each part of this section in plain words. 
+
+The assistant can say what this section says in this edition, quoting it and linking to it. It will not apply the law to your situation, and nothing here is legal advice. 
+ Plain text of this section Previous: 5-6-34 Next: 5-6-36 
+ Machine-readable https://georgiacommons.org/code/5-6-35.md · https://georgiacommons.org/code/index.md · MCP https://mcp.georgiacommons.org/mcp 
+Georgia Commons is not affiliated with the State of Georgia. The official text is the state's own publication, linked above. Nothing on this page is legal advice. 
+
+ Georgia Commons 
+Making Georgia's public government documents usable for everyone. Free, non-partisan, and built in the public interest. 
+
+Collections Search Bills Meetings Opinions Georgia Code 
+Tools Ask the Commons API MCP server For assistants 
+Our other work Georgia Civic Data Georgia Homeroom 
+Organization About Help and contact Privacy Terms shane@georgiacivicdata.org 
+
+Georgia Commons is an independent project of Georgia Civic Data. It is not affiliated with, operated by, or endorsed by the State of Georgia, its courts, or any government agency. Summaries are for general information and are not legal advice. 
+Bill data from the Georgia General Assembly's website . Opinion data via CourtListener , a project of the Free Law Project, and the Supreme Court of Georgia's website . The Code is read from the volumes the State of Georgia publishes. Bill and opinion summaries are powered by Anthropic Claude. Meeting videos are the House's and the Senate's, on their Vimeo channels; meeting transcripts are made with ElevenLabs and meeting summaries with OpenAI. 
+Created by Georgia Civic Data .
