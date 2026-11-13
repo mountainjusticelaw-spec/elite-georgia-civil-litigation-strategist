@@ -2,7 +2,7 @@
 
 The firm's one civil-litigation skill. It supports a licensed Georgia attorney on any non-criminal matter: strategy, research, motions, briefs, discovery, summary judgment, trial, post-judgment work and appellate issue-spotting.
 
-**Current version:** v2.7. Snapshot of Georgia law as of Nov. 13, 2026. It does not certify that the law is current.
+**Current version:** v2.8. Snapshot of Georgia law as of Nov. 13, 2026. It does not certify that the law is current.
 
 ## What's in this repo
 
@@ -10,6 +10,8 @@ The firm's one civil-litigation skill. It supports a licensed Georgia attorney o
 |---|---|
 | `SKILL.md` | The complete skill: Part A operating core and Part B Georgia reference law (B1–B10) |
 | `README.md` | This file |
+| `AUDIT-2026-11-13-legacy-civil.md` | Audit of the three earlier civil-attorney artifacts and what was carried into v2.8 |
+| `evals/cases.md` | Evaluation cases (no runs recorded yet) |
 
 ## Install
 
@@ -31,6 +33,7 @@ This is a drafting and analysis aid for a licensed attorney. It is not legal adv
 
 ## Version history
 
+- **v2.8** (Nov. 13, 2026): carries in the useful parts of the earlier civil artifacts (see the audit file): fact-basis labels, missing-record rule, operative-instrument and parcel checks, related-proceeding and necessary-party screens, candor about the stronger side, hearing packet, element-proof matrix, source-and-date column in the citation table, PHI handling, § 9-11-35 exams and waiver, settlement-enforcement trap, and an evaluation case set.
 - **v2.7** (Nov. 13, 2026): adds the § 9-11-62 exceptions, cross-claim answer timing, bankruptcy-stay effects on co-defendants, post-judgment garnishment and revival details, TRO limits, and abusive-litigation notice corrections.
 - **v2.4–v2.6:** adds void-verdict vs. waiver (Anthony; Ray v. Stinson), no deemed admissions under USCR 6.5, the 90-day lien affidavit, nonparty requests under § 9-11-34(c), negligent-security elements, and § 24-9-902(11) business records.
 - Earlier versions were combined into v2.4 after source-verified audits.
