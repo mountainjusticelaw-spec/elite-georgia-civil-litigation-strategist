@@ -1,0 +1,158 @@
+Retrieved 2026-11-13 from https://georgiacommons.org/code/9-11-65
+Unofficial text extracted from the page HTML; not the official Code. Navigation text may remain.
+
+O.C.G.A. § 9-11-65. Injunctions and restraining orders. | Georgia Commons 
+
+ Skip to content 
+ Georgia Commons About Products 
+
+Collections 
+
+ Search Every collection in one search 
+
+ Bills General Assembly legislation 
+
+ Meetings What was said in the House and Senate 
+
+ Opinions Georgia Supreme Court decisions 
+
+ Georgia Code State law and the constitutions 
+
+Tools 
+
+ Ask the Commons Answers that quote the documents 
+
+ API Pull any document into your code 
+
+ MCP server Connect your AI assistant 
+
+Our other work 
+
+ Georgia Civic Data Public data on schools, communities, and immigration 
+
+ Georgia Homeroom School standards, grade by grade 
+
+ Español 
+
+ Menu 
+ About 
+
+Collections 
+
+ Search Every collection in one search 
+
+ Bills General Assembly legislation 
+
+ Meetings What was said in the House and Senate 
+
+ Opinions Georgia Supreme Court decisions 
+
+ Georgia Code State law and the constitutions 
+
+Tools 
+
+ Ask the Commons Answers that quote the documents 
+
+ API Pull any document into your code 
+
+ MCP server Connect your AI assistant 
+
+Our other work 
+
+ Georgia Civic Data Public data on schools, communities, and immigration 
+
+ Georgia Homeroom School standards, grade by grade 
+
+ Español (opens in a new tab) 
+ Georgia Code 
+ / Title 9 
+ / Chapter 11 
+ / 9-11-65 
+Official Code of Georgia Annotated 
+Title 9. CIVIL PRACTICE · Chapter 11. CIVIL PRACTICE ACT · Article 8. PROVISIONAL AND FINAL REMEDIES AND SPECIAL PROCEEDINGS 
+9-11-65 . Injunctions and restraining orders. 
+ Active 
+Current through: Including Acts of the 2025 Regular Session of the General Assembly. Copy for LLM View as markdown View raw Send to AI 
+ Open in Claude 
+ Open in Claude app 
+ Open in ChatGPT 
+
+ (a) 
+
+Interlocutory injunction. # 
+
+ (1) 
+
+Notice. No interlocutory injunction shall be issued without notice to the adverse party. # 
+
+ (2) 
+
+Consolidation of hearing with trial on merits. Before or after the commencement of the hearing of an application for an interlocutory injunction, the court may order the trial of the action on the merits to be advanced and consolidated with the hearing of the application. Even when this consolidation is not ordered, any evidence received upon an application for an interlocutory injunction which would be admissible upon the trial on the merits shall become a part of the record on the trial and need not be repeated upon the trial. This paragraph shall be construed and applied so as to save any rights of the parties which they may have to trial by jury. # 
+
+ (b) 
+
+Temporary restraining order; when granted without notice; duration; hearing; application to dissolve or modify. A temporary restraining order may be granted without written or oral notice to the adverse party or his attorney only if: # 
+
+ (1) 
+
+It clearly appears from specific facts shown by affidavit or by the verified complaint that immediate and irreparable injury, loss, or damage will result to the applicant before the adverse party or his attorney can be heard in opposition; and # 
+
+ (2) 
+
+The applicant’s attorney certifies to the court, in writing, the efforts, if any, which have been made to give the notice and the reasons supporting the party’s claim that notice should not be required. # 
+
+Every temporary restraining order granted without notice shall be endorsed with the date and hour of issuance, shall be filed forthwith in the clerk’s office and entered of record, and shall expire by its terms within such time after entry, not to exceed 30 days, as the court fixes, unless the party against whom the order is directed consents that it may be extended for a longer period. In case a temporary restraining order is granted without notice, the motion for an interlocutory injunction shall be set down for hearing at the earliest possible time and shall take precedence over all matters except older matters of the same character; when the motion comes on for hearing, the party who obtained the temporary restraining order shall proceed with the application for an interlocutory injunction; and, if he does not do so, the court shall dissolve the temporary restraining order. On two days’ notice to the party who obtained the temporary restraining order without notice or on such shorter notice to that party as the court may prescribe, the adverse party may appear and move its dissolution or modification; and in that event the court shall proceed to hear and determine the motion as expeditiously as the ends of justice require. 
+
+ (c) 
+
+Security. As a prerequisite to the issuance of a restraining order or an interlocutory injunction, the court may require the giving of security by the applicant, in such sum as the court deems proper, for the payment of such costs and damages as may be incurred or suffered by any party who is found to have been enjoined or restrained wrongfully. A surety upon a bond or undertaking under this Code section submits himself to the jurisdiction of the court and irrevocably appoints the clerk of the court as his agent upon whom any papers affecting his liability on the bond or undertaking may be served. His liability may be enforced on motion without the necessity of an independent action. The motion and such notice of the motion as the court prescribes may be served on the clerk of the court, who shall forthwith mail copies to the persons giving the security if their addresses are known. # 
+
+ (d) 
+
+Form and scope of injunction or restraining order. Every order granting an injunction and every restraining order shall be specific in terms; shall describe in reasonable detail, and not by reference to the complaint or other document, the act or acts sought to be restrained; and is binding only upon the parties to the action, their officers, agents, servants, employees, and attorneys, and upon those persons in active concert or participation with them who receive notice of the order by personal service or otherwise. # 
+
+ (e) 
+
+When inapplicable. This Code section is not applicable to actions for divorce, alimony, separate maintenance, or custody of children. In such actions, the court may make prohibitive or mandatory orders, with or without notice or bond, and upon such terms and conditions as the court may deem just. # 
+
+The notes below are printed with the section but are not enacted law (O.C.G.A. § 1-1-1(c)). They are shown apart from the text. 
+History 
+
+Ga. L. 1966, p. 609, § 65; Ga. L. 1967, p. 226, § 31; Ga. L. 1972, p. 689, §§ 10, 11. 
+Cross references 
+
+Injunctions generally, T. 9, C. 5. Equity generally, T. 23. Issuance of injunction to prevent nuisance, § 41-2-4. 
+Law reviews 
+
+For article discussing validity of ex parte injunction affecting constitutionally protected rights, see 7 Ga. L. Rev. 246 (1973). For survey article on zoning and land use law, see 59 Mercer L. Rev. 493 (2007).
+
+For comment, ‘‘Engendering Fairness in Domestic Violence Arrests: Improving Police Accountability Through the Equal Protection Clause,’’ see 60 Emory L.J. 1011 (2011). 
+Other notes 
+
+ U.S. Code. For provisions of Federal Rules of Civil Procedure, Rule 65, and annotations pertaining thereto, see 28 U.S.C. 
+
+ Read the official page (the state's PDF, opened at the page this text was read from). 
+Current through: Including Acts of the 2025 Regular Session of the General Assembly. 
+Text read from t9-ch11-(v7)-2015-pdf.pdf, Volume V7, 2015 edition, pages 1019 to 1021; merge action: annotated; file SHA-256 3e6a3f858b06. 
+ Your question about O.C.G.A. § 9-11-65. Injunctions and restraining orders. 
+ Ask 
+
+ What does this section say? 
+ Explain each part of this section in plain words. 
+
+The assistant can say what this section says in this edition, quoting it and linking to it. It will not apply the law to your situation, and nothing here is legal advice. 
+ Plain text of this section Previous: 9-11-64 Next: 9-11-66 
+ Machine-readable https://georgiacommons.org/code/9-11-65.md · https://georgiacommons.org/code/index.md · MCP https://mcp.georgiacommons.org/mcp 
+Georgia Commons is not affiliated with the State of Georgia. The official text is the state's own publication, linked above. Nothing on this page is legal advice. 
+
+ Georgia Commons 
+Making Georgia's public government documents usable for everyone. Free, non-partisan, and built in the public interest. 
+
+Collections Search Bills Meetings Opinions Georgia Code 
+Tools Ask the Commons API MCP server For assistants 
+Our other work Georgia Civic Data Georgia Homeroom 
+Organization About Help and contact Privacy Terms shane@georgiacivicdata.org 
+
+Georgia Commons is an independent project of Georgia Civic Data. It is not affiliated with, operated by, or endorsed by the State of Georgia, its courts, or any government agency. Summaries are for general information and are not legal advice. 
+Bill data from the Georgia General Assembly's website . Opinion data via CourtListener , a project of the Free Law Project, and the Supreme Court of Georgia's website . The Code is read from the volumes the State of Georgia publishes. Bill and opinion summaries are powered by Anthropic Claude. Meeting videos are the House's and the Senate's, on their Vimeo channels; meeting transcripts are made with ElevenLabs and meeting summaries with OpenAI. 
+Created by Georgia Civic Data .
