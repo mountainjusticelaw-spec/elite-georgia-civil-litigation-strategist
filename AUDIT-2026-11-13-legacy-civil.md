@@ -92,3 +92,67 @@ These describe what was checked during this audit. They are not verification for
 
 - v2.8 was checked by text inspection only. No evaluation runs have been recorded, so v2.8 behaves no better or worse than v2.7 on any evidence yet.
 - Nothing was removed from GrokEcosystem or either WeaverLawOS repo. Removing or archiving them still needs the owner's approval.
+
+---
+
+# Part 2 — Manus audit of v2.7 (four documents, Nov. 13, 2026)
+
+**What was reviewed:**
+- the Independent Audit Report (42.7/100);
+- the slide deck;
+- the remediation checklist;
+- the opposing-counsel risk assessment;
+- the 100/100 roadmap.
+
+**Method:** I checked each legal finding against primary text pulled on Nov. 13, 2026:
+- enrolled SB 68, SB 69 and SB 298 ("AS PASSED" PDFs from legis.ga.gov);
+- the codified text and Code Commission notes for §§ 9-11-12, 9-11-23, 9-11-41, 9-11-65, 5-6-34, 5-6-35 and 40-8-76.1 (georgiacommons.org, unofficial);
+- Court of Appeals Rule 30 (gaappeals.gov, official, effective Mar. 26, 2026).
+
+**About the score:** the report says itself that "the underlying v2.7 file was not separately available for direct inspection." The 42.7 figure is therefore a synthesis of other audits' notes, not a scored reading of the file. Treat it as unreproduced.
+
+## Findings confirmed and fixed in v2.8
+
+| # | Manus finding | Primary source | Result |
+|---|---|---|---|
+| 1 | Cross-claims and counterclaims need no answer | § 9-11-12(a)(1) as amended: "shall not require an answer, unless one is required by order of the court, and shall automatically stand denied" | **v2.7 was wrong.** The error was introduced in v2.7 and is now fixed in B3. |
+| 2 | § 9-11-12(j) stay wording is outdated | Codified (j)(1) says "before filing an answer"; (j)(3) has no "shall not extend" | **Confirmed.** B1 rewritten. A motion filed with or after the answer triggers no stay. |
+| 3 | There is no summary-judgment trigger in § 9-11-41(a) | Codified (a)(1)(A) names only the answer | **Confirmed** (the written report is right). The slide deck's "window closes upon service of MSJ" is **wrong**. |
+| 4 | "File both" is not a cure | § 5-6-35(j): a timely application in a direct-appeal case "shall" be granted | **Partly right.** Calling dual filing "not authorized" overstates it, but the instruction was imprecise. Replaced with the statute's own rule: in direct-vs-discretionary doubt, file a timely application. A certificate is still required for interlocutory orders. |
+| 5 | SB 69's seatbelt clause governs | Code editor's note: SB 69 signed last, so its applicability controls | **Confirmed.** Prior law governs actions commenced before 4/21/2025. The SB 68 argument is noted as the weaker position. |
+| 6 | Bifurcation wording | SB 68: "elect, by written demand prior to the entry of the pretrial order" | **Confirmed** (wording only). |
+| 7 | Negligent-security elements compressed | § 51-3-51 has five elements; the § 51-3-54(7) exclusion covers warning-based claims only | **Confirmed.** Added element (2), the clear-and-convincing qualifier, the precise exclusions, and the § 51-3-56(2) argument bar. |
+| 8 | Class-certification appeal citation | § 9-11-23(g), not (f); 30 days; trial court stayed during the appeal | **Citation error confirmed and fixed.** |
+| 9 | Rule 30 details missing | Rule 30(a), (c), (e), (h), (j) | **Adopted**, tagged [V-P]. |
+| 10 | Hard stop limited to citations; self-correction overclaims; no Part B banner; deadlines without a source document | (control design) | **Adopted as instructions.** |
+| 11 | Conflicts, withdrawal and staff-use screens | Ga. RPC 1.7, 1.9, 1.10, 1.16, 1.18, 5.3, 5.5; USCR 4.3 | **Adopted as flags** ([K — pull]). |
+| 12 | JNOV can't add grounds | — | **Adopted** as [K — pull]. |
+
+**Found during this check but missed by both v2.7 and Manus:**
+- **SB 298 numbering.** The Code Commission redesignated SB 298's paragraphs as § 5-6-34(a)(15) (immunity) and (a)(16) (legislative privilege), because HB 155 added (a)(14), a zoning direct appeal. v2.7 cited (a)(14); Manus cited (a)(14)–(15). Both are now off. Fixed, and HB 155 was added to B1.
+
+## Findings rejected
+
+| Manus finding | Why rejected |
+|---|---|
+| SB 298's July 1, 2025 date is "unverified/materially unreliable" | The codified history shows SB 298 effective July 1, 2025, and the enrolled act has no applicability clause. v2.7 was right on the date. |
+| SB 298 concerns "Magistrate-to-Superior court routing" (slide 6) | SB 298 amends only § 5-6-34(a). |
+| TRO rule "FAILED" | v2.7 matched § 9-11-65(b): a TRO without notice can last no more than 30 days, and only the restrained party's consent extends it. The ex parte scope is now stated explicitly. |
+| The certificate "entered within 10 days" rule conflates events | § 5-6-34(b): the judge "certifies within ten days of entry," and the application is due "within ten days after such certificate is granted." Rule 30(a) defines entry as filing with the clerk; that is now added. |
+| "Citation Audit Table is missing from the skill" | The table is produced with each deliverable (A1, A3 rule 8), not stored in the skill. Its columns were expanded. |
+| Downgrade every tag to LEAD | A3 already treats every Part B authority as LEAD until pulled. A banner now repeats this at the top of Part B. |
+| v2.6/v2.7 version drift | The canonical file contains no v2.6 reference. |
+| The 122-day 2020 tolling rule is unsupported | It is already tagged [V-S — pull] with the order-text caveat. |
+| Extra USCR 6.5 consequences | B3 already says a court may strike a noncompliant response. The other consequences were offered without authority. |
+| Authenticated identity, immutable logs, document hashes, a fail-closed date engine, second review | These are software controls. A skill file can instruct but can't enforce or log. They belong in WeaverLawOS if wanted. Git history already preserves every version. |
+| A 100/100 score reachable by editing the skill | The roadmap's own gates (authenticated actions, immutable logs, reproducible engine outputs) need software. A skill file can reach "no known false rule + every proposition statused + evaluated cases pass," but not the full rubric. |
+
+**Opposing-counsel memo:** sound firm-governance advice. It belongs in firm policy, not in the skill:
+- preserve prior versions;
+- don't backfill audit tables;
+- analyze privilege document by document;
+- keep prospective controls separate from retrospective correction.
+
+The skill's self-correction rule (A3 rule 9) and the hard stop already point the same way.
+
+**Limits:** georgiacommons.org is unofficial code text, so those items are tagged [V-S], not [V-P]. The enrolled acts were read as "AS PASSED" PDFs. No evaluation runs have been recorded yet.
