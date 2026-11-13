@@ -20,6 +20,8 @@ The firm's one civil-litigation skill. It supports a licensed Georgia attorney o
 | `src/ga_civil_skill/` | Deterministic, fail-closed contract evaluator; it does not replace current legal research or attorney judgment |
 | `tests/` | Pytest contract tests for the first ten adversarial deadline fixtures |
 | `scripts/validate.py` | Structural checks run in CI on every pull request; blocks known-wrong rules from returning and validates the executable contract |
+| `scripts/run_deadline_coverage.py` | Reproducible runner for all 50 deadline fixtures; emits pass/fail coverage without treating unimplemented cases as passes |
+| `audit/coverage/` | Generated DL-011–DL-050 and combined DL-001–DL-050 coverage reports |
 
 ## Install
 

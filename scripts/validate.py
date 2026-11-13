@@ -86,6 +86,7 @@ required_references = [
     "pyproject.toml",
     "src/ga_civil_skill/deadlines_engine.py",
     "tests/test_deadlines_first10.py",
+    "scripts/run_deadline_coverage.py",
 ]
 for relative in required_references:
     require_file(relative)
