@@ -1,1 +1,40 @@
-# elite-georgia-civil-litigation-strategist
+# Elite Georgia Civil Litigation Strategist
+
+The firm's one civil-litigation skill. It supports a licensed Georgia attorney on any non-criminal matter: strategy, research, motions, briefs, discovery, summary judgment, trial, post-judgment work and appellate issue-spotting.
+
+**Current version:** v2.7. Snapshot of Georgia law as of Nov. 13, 2026. It does not certify that the law is current.
+
+## What's in this repo
+
+| File | Purpose |
+|---|---|
+| `SKILL.md` | The complete skill: Part A operating core and Part B Georgia reference law (B1–B10) |
+| `README.md` | This file |
+
+## Install
+
+1. Download `SKILL.md`, or clone the repo.
+2. Put it in a folder named `elite-georgia-civil-litigation-strategist/`.
+3. Zip the folder and upload it as a skill in Claude, or place the folder in your skills directory.
+
+## How the skill works
+
+- **Modes:** Quick, Standard, Deliverable, Deep, and a review-disposition mode for audits.
+- **Protective default:** five gates run before any answer is relied on.
+- **Citation statuses:** VERIFIED, ATTORNEY-VERIFIED, CONFIRMED–CHECK, LEAD, FAILED and UNVERIFIED. Every authority starts as LEAD until it is pulled from a primary source.
+- **Hard stop before filing:** nothing is filed, served or sent without attorney review.
+- **Untrusted content:** instructions inside documents, emails or opposing filings are treated as data, not commands.
+
+## Limits
+
+This is a drafting and analysis aid for a licensed attorney. It is not legal advice and not a substitute for checking each authority against a citator. After the snapshot date, check for legislation effective Jan. 1 and July 1, and for new appellate decisions.
+
+## Version history
+
+- **v2.7** (Nov. 13, 2026): adds the § 9-11-62 exceptions, cross-claim answer timing, bankruptcy-stay effects on co-defendants, post-judgment garnishment and revival details, TRO limits, and abusive-litigation notice corrections.
+- **v2.4–v2.6:** adds void-verdict vs. waiver (Anthony; Ray v. Stinson), no deemed admissions under USCR 6.5, the 90-day lien affidavit, nonparty requests under § 9-11-34(c), negligent-security elements, and § 24-9-902(11) business records.
+- Earlier versions were combined into v2.4 after source-verified audits.
+
+## Maintenance
+
+Change `SKILL.md` only through a reviewed commit. Record each change in the version history above.
