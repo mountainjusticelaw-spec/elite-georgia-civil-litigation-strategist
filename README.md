@@ -12,6 +12,7 @@ The firm's one civil-litigation skill. It supports a licensed Georgia attorney o
 | `README.md` | This file |
 | `AUDIT-2026-11-13-legacy-civil.md` | Part 1: audit of the earlier civil artifacts. Part 2: disposition of the Manus audit, with sources |
 | `evals/cases.md` | Evaluation cases (no runs recorded yet) |
+| `evals/deadlines-adversarial.yaml` | 50 adversarial deadline cases from Manus; four expectations corrected against primary sources (marked REVISED); no runs recorded |
 | `authority-ledger/` | One row per checked proposition, with the source text read, retrieval date, and SHA-256 checksums |
 | `audit/baseline/` | Hash and location of the unchanged v2.7 file |
 | `scripts/validate.py` | Structural checks run in CI on every pull request; blocks known-wrong rules from returning. Checks no legal proposition |

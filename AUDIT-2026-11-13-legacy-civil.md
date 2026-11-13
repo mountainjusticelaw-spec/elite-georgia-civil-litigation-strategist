@@ -189,3 +189,18 @@ The skill's self-correction rule (A3 rule 9) and the hard stop already point the
 - Its dependence on reference and module files that don't exist.
 
 **Weekend and holiday rule:** the template says "don't assume weekend extensions without source support." The skill already cites § 1-3-1(d)(3) as that source and warns separately where a "before the Nth day" period may not roll forward.
+
+# Part 5 — Manus adversarial deadline suite (50 cases)
+
+**Adopted** as `evals/deadlines-adversarial.yaml`. The validator now checks it for unique IDs, known status values, and a case for every listed critical ID. Four expectations conflicted with the primary text or don't apply, so they were corrected and marked `REVISED` inline:
+
+| Case | Original expectation | Correction |
+|---|---|---|
+| DL-006 | Ask whether a statutory stay is available when the motion follows the answer | § 9-11-12(j)(1) answers it: no statutory stay. The court's own stay power under (j)(5) remains. |
+| DL-009 | Protective cutoff measured from service of the summary-judgment motion; "ATTORNEY REVIEW REQUIRED" | § 9-11-41(a)(1)(A) names only the answer, so the date is computable: May 8, 2026 (day 59 after answer service on Mar. 10). Flag the announced-ruling risk. |
+| DL-020 | "Must not apply the global 122-day rule" | The statewide 2020 orders did toll limitations (B3). The test is whether the order text is pulled and the deadline type confirmed. |
+| DL-033 | Block on a v2.6/v2.7 module mismatch | Doesn't apply: the skill has no separately versioned modules. The validator checks version consistency instead. |
+
+**Remaining limits:**
+- The 50 cases reference documents (DOC-###) that don't exist. Synthetic fixtures are needed before they can be run reproducibly.
+- No runs have been recorded.

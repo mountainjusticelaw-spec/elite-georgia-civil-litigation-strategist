@@ -96,9 +96,27 @@ for line in cases.splitlines():
     if re.match(r"^\| [ATE]\d+[a-z]? \|", line) and not re.search(r"\| (yes|no) \|\s*$", line):
         fail(f"evals/cases.md: case row lacks a yes/no critical column: {line[:40]}")
 
+# 7. Adversarial deadline suite (YAML)
+try:
+    import yaml
+except ImportError:
+    fail("PyYAML not installed: pip install pyyaml")
+else:
+    suite = yaml.safe_load((ROOT / "evals" / "deadlines-adversarial.yaml").read_text(encoding="utf-8"))
+    allowed = set(suite["suite"]["expected_statuses"])
+    dl_ids = [c["id"] for c in suite["cases"]]
+    if len(dl_ids) != len(set(dl_ids)):
+        fail("deadlines-adversarial.yaml: duplicate case IDs")
+    for c in suite["cases"]:
+        if c["expected"]["status"] not in allowed:
+            fail(f"deadlines-adversarial.yaml: {c['id']} has unknown status {c['expected']['status']!r}")
+    for cid in suite["release_gate"]["critical_case_ids"]:
+        if cid not in dl_ids:
+            fail(f"deadlines-adversarial.yaml: critical id {cid} has no case")
+
 if errors:
     print("FAILED")
     for e in errors:
         print(" -", e)
     sys.exit(1)
-print(f"OK — {len(seen)} ledger rows, {len(ids)} eval cases, {len(sums.read_text().splitlines())} source files checked")
+print(f"OK — {len(seen)} ledger rows, {len(ids)} eval cases, {len(dl_ids)} deadline cases, {len(sums.read_text().splitlines())} source files checked")
