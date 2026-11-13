@@ -11,9 +11,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install package and test dependencies
-        run: python -m pip install --upgrade pip && python -m pip install -e ".[test]"
-      - name: Structural and fail-closed validation
-        run: python scripts/validate.py
-      - name: Deadline contract tests
-        run: python -m pytest tests/test_deadlines_first10.py
+      - run: pip install pyyaml
+      - name: Structural checks (frontmatter, version, known-wrong rules, ledger, checksums, eval cases)
+        run: python3 scripts/validate.py

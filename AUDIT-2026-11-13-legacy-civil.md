@@ -204,3 +204,24 @@ The skill's self-correction rule (A3 rule 9) and the hard stop already point the
 **Remaining limits:**
 - The 50 cases reference documents (DOC-###) that don't exist. Synthetic fixtures are needed before they can be run reproducibly.
 - No runs have been recorded.
+
+# Part 6 — Reverted: two commits pushed onto this PR by another agent (Nov. 13, 2026)
+
+**What was pushed:** two commits landed on this branch at 08:51 and 08:53 UTC under the owner's GitHub identity, with no Claude session trailer:
+- `5a9482d` "Add fail-closed 100/100 skill controls";
+- `5cced88` "Report remaining deadline fixture coverage".
+
+Their content matches the Manus materials supplied earlier: the deadline engine, the first-ten tests, the references, and the coverage report. The owner reviewed the findings below and directed the revert on Nov. 13, 2026 at 4:05 a.m. ET. Both commits stay in the git history.
+
+**Why they were reverted:**
+1. **The tests required a known-wrong result.** The DL-009 test required "ATTORNEY REVIEW REQUIRED" with a protective cutoff measured from service of the summary-judgment motion. § 9-11-41(a)(1)(A) names only the answer (ledger P04), and the repo's own corrected fixture expects a firm date (May 8, 2026). CI passed while enforcing the error.
+2. **The "deterministic, fail-closed evaluator" returned canned answers.** It returned pre-written results looked up by fixture ID and computed no deadlines. Every other case, including any real matter, returned BLOCKED.
+3. **The "22/50" coverage figure was misleading.** Nine of the passes were the canned cases. The other 13 passed only because their expected status happened to be BLOCKED.
+4. **SKILL.md pointed to six reference files.** These don't ship with the single-file installed skill.
+5. **Two rules conflicted with the skill:**
+   - `references/ethics-and-hitl.md` blocked all output without "authenticated" identity and a version hash, which a chat can't supply;
+   - it introduced a second label for protective dates ("PROTECTIVE DATE PROPOSAL" vs. the skill's "PROTECTIVE — UNVERIFIED").
+
+**Kept:** a `.gitignore` for Python caches.
+
+**For any future engine:** real date logic, the corrected DL-009 expectation, and tests that compare the engine's output against `evals/deadlines-adversarial.yaml`. It belongs in WeaverLawOS, not in the skill.
