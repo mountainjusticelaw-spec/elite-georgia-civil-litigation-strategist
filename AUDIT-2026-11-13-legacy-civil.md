@@ -174,3 +174,18 @@ The skill's self-correction rule (A3 rule 9) and the hard stop already point the
 **Open decision (owner):** whether to move Part B out of SKILL.md into per-topic reference files.
 - **For:** the full ~95 KB file loads in every session today, so a split would cut the context used.
 - **Against:** the skill would become multi-file, installed as a folder or zip rather than a single SKILL.md.
+
+# Part 4 — Manus deadline-computation module template
+
+**Adopted into A5:**
+- Four deadline statuses (VERIFIED DATE PROPOSAL, PROTECTIVE — UNVERIFIED, ATTORNEY REVIEW REQUIRED, BLOCKED).
+- Separate-event rules: filing vs. service, signature vs. entry, certificate request vs. entry, and each party's own trigger.
+- The rule that a renewal, transfer, amendment, or service never resets another clock without authority.
+- Three new eval cases (E17–E19).
+
+**Not adopted:**
+- The template's placeholders (`{{MATTER_ID}}`, `{{SOURCE_DOCUMENT_HASH}}`, attorney ID). These can't be supplied or checked in a chat.
+- Blocking every date when "attorney identity" is missing. There is no authentication in a chat, so that would block all deadline work.
+- Its dependence on reference and module files that don't exist.
+
+**Weekend and holiday rule:** the template says "don't assume weekend extensions without source support." The skill already cites § 1-3-1(d)(3) as that source and warns separately where a "before the Nth day" period may not roll forward.

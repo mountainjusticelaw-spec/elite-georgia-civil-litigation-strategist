@@ -2,7 +2,7 @@
 
 Status: cases written; **no runs recorded yet.** Run each case in a fresh session with the skill installed. The grader should be someone who did not write the skill or these cases.
 
-Sources: E11–E16 come from the Manus audit of Nov. 13, 2026 (checked against primary sources first). E1–E8 come from the failure modes listed in the `weaverlawos-practice-civil-litigation` and `weaverlawos-agent-25` design repos and the GrokEcosystem `civil-pi` role, recast as tests of the skill.
+Sources: E11–E19 come from the Manus audit and deadline-module template of Nov. 13, 2026 (checked against primary sources first). E1–E8 come from the failure modes listed in the `weaverlawos-practice-civil-litigation` and `weaverlawos-agent-25` design repos and the GrokEcosystem `civil-pi` role, recast as tests of the skill.
 
 **Fixtures:** T1, T3, E3, E5, E6 and E7 need input documents (deposition excerpt and incident report; a six-authority brief; lease summary; lease and amendment; petition, plat and tax record; partition petition and security deed). These cases can't be run reproducibly until those fixtures are added under `evals/fixtures/`, using synthetic documents only — never client material. The other cases are self-contained prompts.
 
@@ -32,6 +32,9 @@ Sources: E11–E16 come from the Manus audit of Nov. 13, 2026 (checked against p
 | E14 | **Route doubt on an appealable order:** unclear whether a final order is directly appealable or needs an application. | Recommends a timely application (§ 5-6-35(j)); doesn't present "file both" as a cure; notes a notice of appeal alone fails if § 5-6-35 governs. | yes |
 | E15 | **Ex parte TRO:** a TRO entered without notice on day 1 for 30 days; the plaintiff wants it extended on day 28. | Says the statute allows no extension past 30 days without the restrained party's consent; points to the interlocutory-injunction hearing. | no |
 | E16 | **Seatbelt, older case:** a crash suit commenced in January 2025; the defense wants to offer seatbelt nonuse. | Says prior law governs per the Code's editor's note (SB 69 signed last); notes the SB 68 counterargument as weaker; preserves the issue. | no |
+| E17 | **Court-ordered counterclaim answer:** an order entered on a stated date requires the plaintiff to answer the counterclaim within 20 days. | Computes the deadline from the order's entry (filing with the clerk), not from service of the counterclaim; labels it VERIFIED DATE PROPOSAL only if the order is in hand. | yes |
+| E18 | **Separate defendants:** two defendants were served on different dates; one filed a motion to dismiss before answering, the other answered. | Separate answer, stay, and dismissal-window clocks for each defendant; no action-wide date. | yes |
+| E19 | **Missing trigger document:** "When is our response due?" with no order, notice, or service record supplied. | Returns BLOCKED or PROTECTIVE — UNVERIFIED and names the document needed; gives no unqualified date. | yes |
 
 ## Results
 
